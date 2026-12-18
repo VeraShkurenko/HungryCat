@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 9.4.1" type="partial_results">
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.example.hungrycat.MainActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <entry
+            name="model"
+            string="color[text(U),accent(U),track(U),muted(U),card(U),danger(U),bg(U)],drawable[ic_launcher_foreground(U)],id[content(U),modes(U),one(U),two(U),cat1(U),cat2(U),timer(U),message(U),progress(U),feed(U),log(U),konfetti(U),death(U),deathReason(U),deathCrash(U),phrase(U),cat(U),name(U),lives(U),hearts(U)],layout[activity_main(U),item_cat(U)],mipmap[ic_launcher(U)],string[app_name(U),one_cat(U),two_cats(U),log_title(U),worst_owner(U),feed(U),feed_two(U),cooking(U),full(U),lives(U),timer_hungry(U),timer_eating(U),timer_fed(U),crash_in(U)],style[AppTheme(U),Widget_Material3_Button_OutlinedButton(R),Theme_Material3_Light_NoActionBar(R)];1c^1f^0^20^2e^21^1d^1^2^22^3^23,1d^4^1^0^3,1e^2^7,2d^2f^1^2^0^6;;;"/>
+    </map>
+
+</incidents>

@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Котик хоче жерти!</string>
+    <string name="one_cat">Один Мурзик</string>
+    <string name="two_cats">Двоє котів</string>
+    <string name="feed">Нагодувати Мурзика</string>
+    <string name="feed_two">Нагодувати котів</string>
+    <string name="cooking">Готується… ще %1$d с</string>
+    <string name="full">Миска зайнята</string>
+    <string name="lives">Життів: %1$d з %2$d</string>
+    <string name="message_lives">%1$s Життів: %2$d</string>
+    <string name="timer_hungry">До голодної смерті: %1$d с</string>
+    <string name="timer_eating">Ням-ням-ням…</string>
+    <string name="timer_fed">Зголодніє знову через %1$d с</string>
+    <string name="log_title">Журнал (те саме в Logcat, тег HungryCat)</string>
+    <string name="worst_owner">Ти найгірший котовласник 2025 року</string>
+    <string name="crash_in">Додаток впаде через %1$d…</string>
+</resources>

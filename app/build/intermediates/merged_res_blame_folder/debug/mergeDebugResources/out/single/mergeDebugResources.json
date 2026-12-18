@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.example.hungrycat.app-debug-39:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.hungrycat.app-main-41:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.hungrycat.app-debug-39:/layout_activity_main.xml.flat",
+        "source": "com.example.hungrycat.app-main-41:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.hungrycat.app-debug-39:/mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "com.example.hungrycat.app-main-41:/mipmap-anydpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.hungrycat.app-debug-39:/layout_item_cat.xml.flat",
+        "source": "com.example.hungrycat.app-main-41:/layout/item_cat.xml"
+    }
+]
